@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+# Read-only token: the workflow only checks out and tests (security review B3).
+permissions:
+  contents: read
+
+# The repository has no market data: tests use invented samples, and the e2e run covers the app before a recording exists.
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      DATA_MODE: snapshot
+      # No live Solana RPC for pasted wallets in CI: the server stays offline.
+      WALLET_RPC: "off"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run check-privacy
+      - run: npm run build
+      - run: npm run check-bundle
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+        env:
+          CI: "true"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-traces
+          path: test-results/
+          retention-days: 7

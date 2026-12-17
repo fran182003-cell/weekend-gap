@@ -1,0 +1,56 @@
+{
+  "name": "weekend-gap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Weekend Gap: a weekend trading desk for tokenized stocks on Solana, powered by CoinGecko onchain data.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:devnet": "vitest run --config vitest.devnet.config.ts",
+    "e2e": "tsx scripts/e2e.ts --pass-with-no-tests",
+    "demo": "DEMO_CAPTURES=1 tsx scripts/e2e.ts demo --project=desktop",
+    "snapshot": "tsx --conditions=react-server scripts/snapshot.ts",
+    "verify-snapshot": "tsx scripts/verify-snapshot.ts",
+    "check-privacy": "tsx scripts/check-privacy.ts",
+    "check-bundle": "tsx scripts/check-bundle.ts",
+    "check-cold-start": "tsx scripts/check-cold-start.ts"
+  },
+  "dependencies": {
+    "@coingecko/coingecko-typescript": "9.1.0",
+    "@date-fns/tz": "1.5.0",
+    "@solana/wallet-adapter-base": "0.9.28",
+    "@solana/wallet-adapter-react": "0.15.40",
+    "@solana/wallet-adapter-react-ui": "0.9.40",
+    "@solana/web3.js": "1.99.0",
+    "buffer": "6.0.3",
+    "date-fns": "4.4.0",
+    "lru-cache": "11.5.4",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "3.11.3",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/turbopack": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,1399 @@
+{
+ "api": 1,
+ "kind": "live",
+ "as_of": "2026-11-23T00:30:00.000Z",
+ "attribution": "On-chain data provided by GeckoTerminal",
+ "mode": {
+  "requested": "auto",
+  "effective": "live",
+  "has_key": true,
+  "fallback_reason": null,
+  "history": "snapshot",
+  "snapshot_date": "2026-12-03"
+ },
+ "snapshot_date": "2026-12-03",
+ "generated_at": "2026-11-23T00:30:00.000Z",
+ "market": {
+  "phase": "weekend",
+  "closed": true,
+  "holiday": null,
+  "session_close": null,
+  "next_open": "2026-11-23T14:30:00.000Z",
+  "window": {
+   "kind": "weekend",
+   "id": "2026-11-21",
+   "close_date": "2026-11-20",
+   "open_date": "2026-11-23",
+   "t_close": "2026-11-20T21:00:00.000Z",
+   "t_open": "2026-11-23T14:30:00.000Z",
+   "long": false,
+   "early_close": false,
+   "holidays": [],
+   "duration_hours": 65.5,
+   "t_close_et": "Fri 2026-11-20 16:00 ET (EST)",
+   "t_open_et": "Mon 2026-11-23 09:30 ET (EST)"
+  },
+  "next_window": {
+   "kind": "holiday",
+   "id": "2026-11-26",
+   "close_date": "2026-11-25",
+   "open_date": "2026-11-27",
+   "t_close": "2026-11-25T21:00:00.000Z",
+   "t_open": "2026-11-27T14:30:00.000Z",
+   "long": true,
+   "early_close": false,
+   "holidays": [
+    {
+     "date": "2026-11-26",
+     "name": "Thanksgiving Day"
+    }
+   ],
+   "duration_hours": 41.5,
+   "t_close_et": "Wed 2026-11-25 16:00 ET (EST)",
+   "t_open_et": "Fri 2026-11-27 09:30 ET (EST)"
+  },
+  "seconds_to_next_window": 246600,
+  "seconds_to_open": 50400
+ },
+ "live": {
+  "state": "live",
+  "reason": null,
+  "label": "LIVE · NYSE closed (weekend) until Mon 2026-11-23 09:30 ET (EST). Latest 5-minute onchain candles, refreshed every 60 s.",
+  "observation": {
+   "id": "sun19",
+   "label": "Sunday 19:00 ET",
+   "at": "2026-11-23T00:00:00.000Z"
+  },
+  "refresh_after_s": 60
+ },
+ "rows": [
+  {
+   "ticker": "TSLAx",
+   "underlying": "TSLA",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh",
+    "name": "TSLAx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 900000,
+    "top_pool": "7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 200,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 210,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 208,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 208,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 210,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh",
+     "name": "TSLAx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 208,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    },
+    {
+     "pool": "7porTR32j7zt69GG4AwoPQx3f3FL2RLpSDKGtPXWTeaQ",
+     "name": "TSLAx / USDC",
+     "rank": null,
+     "volume_usd": null,
+     "chosen": false,
+     "last": null,
+     "error": "rate_limited"
+    }
+   ],
+   "warnings": [
+    "pool_unavailable"
+   ],
+   "origin": "live",
+   "receipt_ids": [
+    "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.TSLAx.m_now",
+     "label": "Live weekend move m_now (TSLAx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 208.00 / 200.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 208,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 200,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.TSLAx.2026-11-21.sun19.m",
+     "label": "Weekend move m (TSLAx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 210.00 / 200.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 210,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 200,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "SPYx",
+   "underlying": "SPY",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm",
+    "name": "SPYx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 800000,
+    "top_pool": "8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 500,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 525,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 520,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 520,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 525,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm",
+     "name": "SPYx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 520,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    },
+    {
+     "pool": "8VzotRh8e6y9V3mLRACzJAfg6dMLm4D22HyqUByVvyoU",
+     "name": "SPYx / USDC",
+     "rank": 2,
+     "volume_usd": 1500,
+     "chosen": false,
+     "last": {
+      "price": 520,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    }
+   ],
+   "warnings": [],
+   "origin": "live",
+   "receipt_ids": [
+    "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.SPYx.m_now",
+     "label": "Live weekend move m_now (SPYx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 520.00 / 500.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 520,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 500,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.SPYx.2026-11-21.sun19.m",
+     "label": "Weekend move m (SPYx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 525.00 / 500.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 525,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 500,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "NVDAx",
+   "underlying": "NVDA",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq",
+    "name": "NVDAx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 1000000,
+    "top_pool": "97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 200,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 210,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 208,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 208,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 210,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq",
+     "name": "NVDAx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 208,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    },
+    {
+     "pool": "9BBmKSMEZ5wQsxGQn9UBCvPJYDTMVh5DcNeQ3zRVQK2Y",
+     "name": "NVDAx / USDC",
+     "rank": 2,
+     "volume_usd": 1500,
+     "chosen": false,
+     "last": {
+      "price": 208,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    },
+    {
+     "pool": "9F74TjpF9PEe23WvDSo6VoA4nNfZAkm3AnK47NU69eMF",
+     "name": "NVDAx / USDC",
+     "rank": 3,
+     "volume_usd": 1500,
+     "chosen": false,
+     "last": {
+      "price": 208,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    }
+   ],
+   "warnings": [],
+   "origin": "live",
+   "receipt_ids": [
+    "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.NVDAx.m_now",
+     "label": "Live weekend move m_now (NVDAx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 208.00 / 200.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 208,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 200,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.NVDAx.2026-11-21.sun19.m",
+     "label": "Weekend move m (NVDAx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 210.00 / 200.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 210,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 200,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "AAPLx",
+   "underlying": "AAPL",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu",
+    "name": "AAPLx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 500000,
+    "top_pool": "9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 150,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 157.5,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 156,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 156,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 157.5,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu",
+     "name": "AAPLx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 156,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    }
+   ],
+   "warnings": [],
+   "origin": "live",
+   "receipt_ids": [
+    "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.AAPLx.m_now",
+     "label": "Live weekend move m_now (AAPLx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 156.00 / 150.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 156,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 150,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.AAPLx.2026-11-21.sun19.m",
+     "label": "Weekend move m (AAPLx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 157.50 / 150.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 157.5,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 150,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool 9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "GOOGLx",
+   "underlying": "GOOGL",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y",
+    "name": "GOOGLx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 450000,
+    "top_pool": "ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 120,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 126,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 124.80000000000001,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 124.80000000000001,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 126,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y",
+     "name": "GOOGLx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 124.80000000000001,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    },
+    {
+     "pool": "AXZgBTfSP3swfmGZW7zZ2RpZRPfNxxocnXyXDbKULyUg",
+     "name": "GOOGLx / USDC",
+     "rank": 2,
+     "volume_usd": 1500,
+     "chosen": false,
+     "last": {
+      "price": 124.80000000000001,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    }
+   ],
+   "warnings": [],
+   "origin": "live",
+   "receipt_ids": [
+    "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.GOOGLx.m_now",
+     "label": "Live weekend move m_now (GOOGLx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 124.80 / 120.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 124.80000000000001,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 120,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.GOOGLx.2026-11-21.sun19.m",
+     "label": "Weekend move m (GOOGLx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 126.00 / 120.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 126,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 120,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "MSTRx",
+   "underlying": "MSTR",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3",
+    "name": "MSTRx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 250000,
+    "top_pool": "B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 90,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 94.5,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 93.60000000000001,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 93.60000000000001,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 94.5,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3",
+     "name": "MSTRx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 93.60000000000001,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    }
+   ],
+   "warnings": [],
+   "origin": "live",
+   "receipt_ids": [
+    "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.MSTRx.m_now",
+     "label": "Live weekend move m_now (MSTRx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 93.60 / 90.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 93.60000000000001,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 90,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3 (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.MSTRx.2026-11-21.sun19.m",
+     "label": "Weekend move m (MSTRx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 94.50 / 90.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 94.5,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 90,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3 (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "CRCLx",
+   "underlying": "CRCL",
+   "status": "live",
+   "error": null,
+   "pool": {
+    "address": "Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7",
+    "name": "CRCLx / USDC",
+    "dex": "raydium-clmm",
+    "rank": 1,
+    "window_volume_usd": 1500,
+    "reserve_usd_today": 200000,
+    "top_pool": "Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7",
+    "fallback": false
+   },
+   "c_fri": {
+    "kind": "c_fri",
+    "status": "ok",
+    "price": 50,
+    "ref_at": "2026-11-20T20:55:00.000Z",
+    "last_trade_at": "2026-11-20T20:55:00.000Z",
+    "age_min": 0,
+    "limit_min": 10
+   },
+   "p_obs": {
+    "kind": "p_obs",
+    "status": "ok",
+    "price": 52.5,
+    "ref_at": "2026-11-23T00:00:00.000Z",
+    "last_trade_at": "2026-11-23T00:00:00.000Z",
+    "age_min": 0,
+    "limit_min": 60
+   },
+   "last": {
+    "price": 52,
+    "candle_start": "2026-11-23T00:25:00.000Z",
+    "age_min": 5,
+    "in_progress": false,
+    "stale": false
+   },
+   "m_now": 0.040000000000000036,
+   "m": 0.050000000000000044,
+   "path": {
+    "low": 52,
+    "low_at": "2026-11-23T00:25:00.000Z",
+    "high": 52.5,
+    "high_at": "2026-11-23T00:00:00.000Z",
+    "m_low": 0.040000000000000036,
+    "m_high": 0.050000000000000044,
+    "traded_candles": 2
+   },
+   "window_status": "pending",
+   "exclusions": [],
+   "exclusion_labels": [],
+   "candidates": [
+    {
+     "pool": "Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7",
+     "name": "CRCLx / USDC",
+     "rank": 1,
+     "volume_usd": 1500,
+     "chosen": true,
+     "last": {
+      "price": 52,
+      "candle_start": "2026-11-23T00:25:00.000Z",
+      "age_min": 5,
+      "in_progress": false,
+      "stale": false
+     },
+     "error": null
+    }
+   ],
+   "warnings": [],
+   "origin": "live",
+   "receipt_ids": [
+    "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+   ],
+   "verify": {
+    "m_now": {
+     "id": "live.CRCLx.m_now",
+     "label": "Live weekend move m_now (CRCLx, 2026-11-23T00:30:00.000Z)",
+     "value": 0.040000000000000036,
+     "unit": "fraction",
+     "formula": "m_now = P_last / C_fri − 1",
+     "calculation": "m_now = 52.00 / 50.00 − 1 = +4.00 %",
+     "inputs": [
+      {
+       "name": "P_last",
+       "value": 52,
+       "detail": "close of the latest 5-min candle with volume > 0 at or before now",
+       "at": "2026-11-23T00:25:00.000Z",
+       "receipt_ids": [
+        "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 50,
+       "detail": "close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7 (volume rank 1 in the window so far)."
+     ]
+    },
+    "m": {
+     "id": "live.CRCLx.2026-11-21.sun19.m",
+     "label": "Weekend move m (CRCLx, weekend of 2026-11-21)",
+     "value": 0.050000000000000044,
+     "unit": "fraction",
+     "formula": "m = P_obs / C_fri − 1",
+     "calculation": "m = 52.50 / 50.00 − 1 = +5.00 %",
+     "inputs": [
+      {
+       "name": "P_obs",
+       "value": 52.5,
+       "detail": "weekend price: close of the last traded 5-min candle at or before the observation time (reference candle 2026-11-23T00:00:00.000Z; last trade 0 min before)",
+       "at": "2026-11-23T00:00:00.000Z",
+       "receipt_ids": [
+        "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+       ]
+      },
+      {
+       "name": "C_fri",
+       "value": 50,
+       "detail": "Friday close (onchain): close of the last traded 5-min candle at or before the one starting at t_close − 5 min (reference candle 2026-11-20T20:55:00.000Z; last trade 0 min before)",
+       "at": "2026-11-20T20:55:00.000Z",
+       "receipt_ids": [
+        "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+       ]
+      }
+     ],
+     "sample": null,
+     "receipt_ids": [
+      "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0"
+     ],
+     "sources": [],
+     "notes": [
+      "Pool Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7 (volume rank 1 in the weekend window)."
+     ]
+    }
+   }
+  }
+ ],
+ "receipts": [
+  {
+   "id": "live/AAPLx/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/9nTRc9YKsmcT8mWyhqQSpoLAjeMAZGFbe3eJaQpt8Jvu/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "a0d48901a3f1216e98e7fac15ec0a5ce6b121e9bed3089f728019ed7223241d6",
+   "bytes": 158,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/CRCLx/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/Bp2HuBWdciXFKV2CnoC1Z4V44QfCmArCQHdzKpArYJc7/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "dc5695f6630659584e1840c249d6e90f0f772ad1dd88bf59784ce3f801fb6449",
+   "bytes": 146,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/GOOGLx/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/ATeP3ACRnkaiXg244pfdjZ3oBETBHu7oE8JsADGsbe9y/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "503ff6e786cdbbe5703ea97accb52313bb53bbeb45f953c032f5f98f051e26b4",
+   "bytes": 210,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/GOOGLx/AXZgBTfSP3swfmGZW7zZ2RpZRPfNxxocnXyXDbKULyUg/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/AXZgBTfSP3swfmGZW7zZ2RpZRPfNxxocnXyXDbKULyUg/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "503ff6e786cdbbe5703ea97accb52313bb53bbeb45f953c032f5f98f051e26b4",
+   "bytes": 210,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/MSTRx/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/B8qLUArXhjYyvaX8RovpeJmRcpZC2XyzpCyRk1is4yP3/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "a3740f8a0690abbd1e0e6f2045d573ca15cf93d4f5b3d4e58204eadae1748e05",
+   "bytes": 206,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/NVDAx/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/97GUB8tDxneBjs1uLr9Fv3cYJ4F9pdPQ3xyjzcNteyhq/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "d69081d284aacf5e4bd875a542b24572fb5ce585be8de9047970d97efa173c92",
+   "bytes": 150,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/NVDAx/9BBmKSMEZ5wQsxGQn9UBCvPJYDTMVh5DcNeQ3zRVQK2Y/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/9BBmKSMEZ5wQsxGQn9UBCvPJYDTMVh5DcNeQ3zRVQK2Y/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "d69081d284aacf5e4bd875a542b24572fb5ce585be8de9047970d97efa173c92",
+   "bytes": 150,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/NVDAx/9F74TjpF9PEe23WvDSo6VoA4nNfZAkm3AnK47NU69eMF/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/9F74TjpF9PEe23WvDSo6VoA4nNfZAkm3AnK47NU69eMF/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "d69081d284aacf5e4bd875a542b24572fb5ce585be8de9047970d97efa173c92",
+   "bytes": 150,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/SPYx/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/8S5Wk8E83ofvLxWpyrt51HturU995zXCTtKBQovuBeUm/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "7163fad1e2e9a49cd6c347f07fabe63250bdab3e593020991caa8f2b9bff0375",
+   "bytes": 150,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/SPYx/8VzotRh8e6y9V3mLRACzJAfg6dMLm4D22HyqUByVvyoU/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/8VzotRh8e6y9V3mLRACzJAfg6dMLm4D22HyqUByVvyoU/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "7163fad1e2e9a49cd6c347f07fabe63250bdab3e593020991caa8f2b9bff0375",
+   "bytes": 150,
+   "status": 200,
+   "origin": "live"
+  },
+  {
+   "id": "live/TSLAx/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/p0",
+   "source": "coingecko",
+   "endpoint": "/onchain/networks/solana/pools/7ktZK7a28phex41kcsct6YBHQt38MMezsoecq1UuiKFh/ohlcv/minute",
+   "params": {
+    "aggregate": 5,
+    "before_timestamp": 1795393800,
+    "limit": 631,
+    "currency": "usd",
+    "include_empty_intervals": true,
+    "token": "base"
+   },
+   "fetched_at": "2026-11-23T00:30:00.000Z",
+   "sha256": "d69081d284aacf5e4bd875a542b24572fb5ce585be8de9047970d97efa173c92",
+   "bytes": 150,
+   "status": 200,
+   "origin": "live"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "api": 1,
+ "kind": "live",
+ "as_of": "2026-12-02T16:00:00.000Z",
+ "attribution": "On-chain data provided by GeckoTerminal",
+ "mode": {
+  "requested": "auto",
+  "effective": "live",
+  "has_key": true,
+  "fallback_reason": null,
+  "history": "snapshot",
+  "snapshot_date": "2026-12-03"
+ },
+ "snapshot_date": "2026-12-03",
+ "generated_at": "2026-12-02T16:00:00.000Z",
+ "market": {
+  "phase": "open",
+  "closed": false,
+  "holiday": null,
+  "session_close": "2026-12-02T21:00:00.000Z",
+  "next_open": null,
+  "window": null,
+  "next_window": {
+   "kind": "weekend",
+   "id": "2026-12-05",
+   "close_date": "2026-12-04",
+   "open_date": "2026-12-07",
+   "t_close": "2026-12-04T21:00:00.000Z",
+   "t_open": "2026-12-07T14:30:00.000Z",
+   "long": false,
+   "early_close": false,
+   "holidays": [],
+   "duration_hours": 65.5,
+   "t_close_et": "Fri 2026-12-04 16:00 ET (EST)",
+   "t_open_et": "Mon 2026-12-07 09:30 ET (EST)"
+  },
+  "seconds_to_next_window": 190800,
+  "seconds_to_open": null
+ },
+ "live": {
+  "state": "replay",
+  "reason": "market_open",
+  "label": "Market open: the gap is closed. Next window: Fri 2026-12-04 16:00 ET (EST). Showing the recorded Replay.",
+  "observation": null,
+  "refresh_after_s": 60
+ },
+ "rows": [],
+ "receipts": []
+}
